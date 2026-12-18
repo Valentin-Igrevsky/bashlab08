@@ -1,0 +1,41 @@
+2026-12-18T04:41:28+00:00
+curl http://127.0.0.1:8080/
+HTTP/1.1 200 OK
+curl -I http://127.0.0.1:8080/
+HTTP/1.1 200 OK
+curl -G --data-urlencode msg=Hello http://127.0.0.1:8080/echo
+HTTP/1.1 200 OK
+curl -G --data-urlencode msg=\<script\>alert\(\'XSS\'\)\</script\> http://127.0.0.1:8080/echo
+HTTP/1.1 200 OK
+curl -G --data-urlencode msg=\<img\ src=x\ onerror=alert\(8\)\> http://127.0.0.1:8080/echo
+HTTP/1.1 200 OK
+curl -G --data-urlencode msg=\{\{7\*7\}\} http://127.0.0.1:8080/echo
+HTTP/1.1 200 OK
+curl -G --data-urlencode username=admin http://127.0.0.1:8080/search
+HTTP/1.1 200 OK
+curl -G --data-urlencode username=admin\'\ OR\ \'1\'=\'1 http://127.0.0.1:8080/search
+HTTP/1.1 200 OK
+curl -G --data-urlencode username=admin\'\ AND\ \'1\'=\'2 http://127.0.0.1:8080/search
+HTTP/1.1 200 OK
+curl http://127.0.0.1:8080/login
+HTTP/1.1 200 OK
+curl --data username=admin\&password=admin123 http://127.0.0.1:8080/login
+HTTP/1.1 200 OK
+curl --data username=user\&password=user123 http://127.0.0.1:8080/login
+HTTP/1.1 200 OK
+curl --data-urlencode username=admin\'\ --\  --data-urlencode password=wrong http://127.0.0.1:8080/login
+HTTP/1.1 200 OK
+curl http://127.0.0.1:8080/profile
+HTTP/1.1 200 OK
+curl -b user=user\;\ role=admin http://127.0.0.1:8080/profile
+HTTP/1.1 200 OK
+curl http://127.0.0.1:8080/admin
+HTTP/1.1 403 FORBIDDEN
+curl -b role=admin http://127.0.0.1:8080/admin
+HTTP/1.1 200 OK
+curl http://127.0.0.1:8080/files/
+HTTP/1.1 200 OK
+curl http://127.0.0.1:8080/files/secret.txt
+HTTP/1.1 200 OK
+curl --path-as-is http://127.0.0.1:8080/files/../app.py
+HTTP/1.1 200 OK

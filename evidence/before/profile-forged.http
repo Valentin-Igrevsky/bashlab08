@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.11.18
+Date: Fri, 18 Dec 2026 04:41:29 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 240
+Connection: close
+
+
+    <h2>Профиль пользователя</h2>
+    <p>Имя: user</p>
+    <p>Роль: admin</p>
+    <p>Cookie легко подделать: можно выдать себе роль 'admin'.</p>
+    <a href="/">Назад</a>
+    

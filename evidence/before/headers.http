@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.11.18
+Date: Fri, 18 Dec 2026 04:41:28 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 625
+Set-Cookie: session=guest-session-id; Path=/
+Connection: close
+

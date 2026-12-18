@@ -1,0 +1,30 @@
+{
+  "dialogs": [
+    "XSS"
+  ],
+  "admin_before_cookie": "Доступ запрещён: вы не admin\n\nПопробуйте изменить cookie 'role'.\n\nНазад",
+  "admin_after_cookie": "Admin panel\n\nСекретные настройки приложения (демо).\n\nDEBUG: true\nFEATURE_FLAG: experimental_mode\nНазад",
+  "profile_after_cookie": "Профиль пользователя\n\nИмя: user\n\nРоль: admin\n\nCookie легко подделать: можно выдать себе роль 'admin'.\n\nНазад",
+  "cookies": [
+    {
+      "name": "role",
+      "value": "admin",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "user",
+      "value": "user",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ]
+}

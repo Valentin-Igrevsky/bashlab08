@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.11.18
+Date: Fri, 18 Dec 2026 04:41:29 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 89
+Set-Cookie: user=user; Path=/
+Set-Cookie: role=user; Path=/
+Connection: close
+
+<h2>Добро пожаловать, user (user)!</h2><a href='/'>На главную</a>

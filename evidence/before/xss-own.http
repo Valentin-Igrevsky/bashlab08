@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.11.18
+Date: Fri, 18 Dec 2026 04:41:29 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 250
+Connection: close
+
+
+    <h2>Echo</h2>
+    <p>Сообщение: <img src=x onerror=alert(8)></p>
+    <p>Попробуйте передать что-нибудь вроде: <code>&lt;script&gt;alert('XSS')&lt;/script&gt;</code></p>
+    <a href="/">Назад</a>
+    

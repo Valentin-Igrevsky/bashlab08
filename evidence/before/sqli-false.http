@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/2.2.3 Python/3.11.18
+Date: Fri, 18 Dec 2026 04:41:29 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 373
+Connection: close
+
+
+    <h2>Поиск пользователя</h2>
+    <p>Запрос: <code>SELECT id, username, role FROM users WHERE username = &#39;admin&#39; AND &#39;1&#39;=&#39;2&#39;</code></p>
+    
+    
+      <p>Ничего не найдено</p>
+    
+    <p>Попробуйте, например: <code>?username=admin' OR '1'='1</code></p>
+    <a href="/">Назад</a>
+    
