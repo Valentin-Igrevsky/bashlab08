@@ -7,7 +7,6 @@
 | ОС                | Kali Linux                                                                    |
 | Репозиторий       | [Valentin-Igrevsky/bashlab08](https://github.com/Valentin-Igrevsky/bashlab08) |
 | Приложение        | Python / Flask, SQLite, Docker                                                |
-| Дата проверок     | 18 декабря 2026 г. (UTC)                                                      |
 
 ## Задание 1: Развертывание и подготовка окружения для уязвимого приложения
 
