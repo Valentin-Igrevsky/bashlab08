@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Server: LabServer
+Date: Fri, 18 Dec 2026 05:07:36 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 90
+Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'none'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Cache-Control: no-store
+Vary: Cookie
+Connection: close
+
+<h2>Профиль пользователя</h2><p>Имя: guest</p><p>Роль: guest</p>

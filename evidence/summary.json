@@ -1,0 +1,22 @@
+{
+  "before": {
+    "types": 9,
+    "instances": 27,
+    "by_risk": {
+      "High": 0,
+      "Medium": 2,
+      "Low": 4,
+      "Informational": 3
+    }
+  },
+  "after": {
+    "types": 3,
+    "instances": 3,
+    "by_risk": {
+      "High": 0,
+      "Medium": 0,
+      "Low": 0,
+      "Informational": 3
+    }
+  }
+}

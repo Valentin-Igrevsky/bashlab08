@@ -1,0 +1,23 @@
+HTTP/1.1 302 FOUND
+Server: LabServer
+Date: Fri, 18 Dec 2026 05:07:36 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 203
+Location: /profile
+Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'none'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Cache-Control: no-store
+Vary: Cookie
+Set-Cookie: session=eyJfcGVybWFuZW50Ijp0cnVlLCJ1aWQiOjF9.ayS_mA.TkWMMBlmJcRYZy50X3ef7Wf4Rj8; Expires=Fri, 18 Dec 2026 05:37:36 GMT; HttpOnly; Path=/; SameSite=Lax
+Connection: close
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/profile">/profile</a>. If not, click the link.

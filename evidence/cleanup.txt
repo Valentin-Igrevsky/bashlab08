@@ -1,0 +1,7 @@
+2026-12-18 UTC
+Executed from lab08: docker compose down
+Container lab08-vulnerable-app stopped and removed.
+Network lab08-net removed.
+Removed only lab08/venv and Python __pycache__ directories of lab08.
+Kept reports, evidence, source code and Docker images.
+Global docker system prune was not run: resources from other labs are outside this cleanup scope.

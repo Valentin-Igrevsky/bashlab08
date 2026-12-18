@@ -1,0 +1,22 @@
+HTTP/1.1 200 OK
+Server: LabServer
+Date: Fri, 18 Dec 2026 05:07:36 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 411
+Content-Security-Policy: default-src 'none'; script-src 'none'; style-src 'none'; img-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-origin
+Cache-Control: no-store
+Vary: Cookie
+Set-Cookie: session=eyJjc3JmX3Rva2VuIjoibXJuMzZ5QkRvaXNSeVhudHd1U1ZzeFZxSEVFVDNVWFdfOFlOZ2ljQ3VOdyJ9.ayS_mA.RglZKY9uPum3ZAslEuXQlwFcS1I; HttpOnly; Path=/; SameSite=Lax
+Connection: close
+
+<h2>Логин</h2><form method="post">
+        <input type="hidden" name="csrf_token" value="mrn36yBDoisRyXntwuSVsxVqHEET3UXW_8YNgicCuNw">
+        <label>Username: <input name="username" autocomplete="username"></label><br>
+        <label>Password: <input type="password" name="password" autocomplete="current-password"></label><br>
+        <button type="submit">Login</button></form><a href='/'>Назад</a>

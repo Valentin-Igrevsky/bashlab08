@@ -1,0 +1,28 @@
+{
+  "dialogs": [],
+  "admin_before_cookie": "Forbidden\n\nYou don't have the permission to access the requested resource. It is either read-protected or not readable by the server.",
+  "admin_after_cookie": "Forbidden\n\nYou don't have the permission to access the requested resource. It is either read-protected or not readable by the server.",
+  "profile_after_cookie": "Профиль пользователя\n\nИмя: guest\n\nРоль: guest",
+  "cookies": [
+    {
+      "name": "role",
+      "value": "admin",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "user",
+      "value": "user",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ]
+}
