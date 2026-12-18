@@ -32,7 +32,9 @@ python3 scripts/report.py
 
 Сканирование перезаписывает артефакты соответствующей фазы. До изменения сохранённых доказательств создайте копию репозитория. Чтобы воспроизвести уязвимое состояние, используйте отдельный checkout коммита `869da0f`, запустите `docker compose up -d --build`, затем `./scripts/manual.sh before` и `PHASE=before ./dast/zap_scan.sh`. Остановите текущий стенд перед запуском другого checkout: оба используют порт 8080 и одно имя контейнера.
 
-Браузерные проверки опциональны: нужны Chromium по `/usr/bin/chromium` и `venv/bin/pip install playwright`. Команда: `venv/bin/python scripts/browser.py after` (или `before` на исходном стенде). Обработчик диалога записывает факт alert в JSON; screenshots делаются после его закрытия. Редактирование cookies через Playwright использует браузерное хранилище, а не ручной интерфейс DevTools.
+Браузерные проверки опциональны: нужны Chromium по `/usr/bin/chromium` и `venv/bin/pip install playwright`. Команда: `venv/bin/python scripts/browser.py after` (или `before` на исходном стенде). Обработчик диалога записывает факт alert в JSON. Редактирование cookies через Playwright использует браузерное хранилище, а не ручной интерфейс DevTools.
+
+`scripts/report.py` обновляет сводку `evidence/summary.json`; текст итогового отчёта редактируется отдельно.
 
 В отчётах `dast/reports/before` и `after` сохранены HTML, JSON, XML, ODT, XLSX, логи и код возврата ZAP. В `evidence` — HTTP-ответы, браузерные подтверждения, тесты и очистка. Конфигурация `zap-baseline.conf` сохранена из задания, скрипт её не подключает и не подавляет предупреждения. Образ ZAP закреплён digest; обновление дополнений отключено `-silent`.
 
