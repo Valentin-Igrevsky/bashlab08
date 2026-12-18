@@ -1,0 +1,14 @@
+test_authentication_and_roles (__main__.SecurityTests.test_authentication_and_roles) ... ok
+test_csrf_and_cookie_flags (__main__.SecurityTests.test_csrf_and_cookie_flags) ... ok
+test_echo_is_data (__main__.SecurityTests.test_echo_is_data) ... ok
+test_file_disclosure (__main__.SecurityTests.test_file_disclosure) ... ok
+test_forged_cookies (__main__.SecurityTests.test_forged_cookies) ... ok
+test_headers_on_errors (__main__.SecurityTests.test_headers_on_errors) ... ok
+test_login_sqli_with_valid_csrf (__main__.SecurityTests.test_login_sqli_with_valid_csrf) ... ok
+test_password_hashes (__main__.SecurityTests.test_password_hashes) ... ok
+test_sqli_search (__main__.SecurityTests.test_sqli_search) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.892s
+
+OK
